@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0D4A3A">
+  <title>Iqro' Jilid 2 | NgajiYuk</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="iqro_2.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="#" class="brand">
+      <span class="brand-icon">ن</span>
+      <span>Ngaji<span class="brand-gold">Yuk</span></span>
+    </a>
+    <a href="halaman_1.html" class="back-link">
+      ← Pilihan Tingkat iqro'
+    </a>
+  </header>
+  </header>
+
+  <main class="container">
+
+    <section class="page-heading">
+      <div>
+        <span class="eyebrow">PROGRAM BELAJAR AL-QUR'AN</span>
+        <h1>Iqro' Jilid 2</h1>
+        <p>Huruf Sambung & Awal Bacaan Panjang</p>
+      </div>
+
+      <div class="progress-card">
+        <div class="progress-info">
+          <span>Progres pembelajaran</span>
+          <strong id="progressText">0 / 6 Bab</strong>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressBar"></div>
+        </div>
+        <small id="progressCaption">Ayo mulai belajar!</small>
+      </div>
+    </section>
+
+    <section class="guide-banner">
+      <div class="guide-icon">✦</div>
+      <div>
+        <strong>Ingat prinsip membaca Iqro' 2</strong>
+        <p>Baca langsung tanpa mengeja. Perhatikan sambungan huruf, huruf yang terputus, dan bedakan bacaan pendek dengan panjang.</p>
+      </div>
+    </section>
+
+    <div class="learning-layout">
+
+      <aside class="sidebar">
+        <div class="sidebar-heading">
+          <span>DAFTAR MATERI</span>
+          <small>6 Bab</small>
+        </div>
+        <div id="chapterList" class="chapter-list"></div>
+
+        <div class="sidebar-tip">
+          <span>💡 Tips belajar</span>
+          <p>Amati bentuk huruf dari kanan ke kiri. Jangan terburu-buru menyambung huruf yang memang tidak dapat menyambung ke kiri.</p>
+        </div>
+      </aside>
+
+      <section class="lesson-area">
+
+        <div class="lesson-heading">
+          <div>
+            <span class="eyebrow" id="chapterNumber">BAB 1</span>
+            <h2 id="chapterTitle">Huruf Sambung & Putus Kiri</h2>
+            <p id="chapterDescription">Kenali bentuk huruf ketika disambung.</p>
+          </div>
+          <span class="status-pill" id="chapterStatus">Belum selesai</span>
+        </div>
+
+        <div class="tab-navigation">
+          <button class="tab-btn active" data-tab="forms">Bedah Bentuk</button>
+          <button class="tab-btn" data-tab="rows">Lembaran Baca</button>
+          <button class="tab-btn" data-tab="length">Pendek & Panjang</button>
+        </div>
+
+        <!-- MODE 1: BEDAH BENTUK -->
+        <section class="tab-panel active" id="formsTab">
+          <div class="section-intro">
+            <div>
+              <h3>Bedah Bentuk Huruf</h3>
+              <p>Pilih huruf untuk melihat perubahan bentuknya dalam sambungan.</p>
+            </div>
+            <span class="mini-label">AWAL · TENGAH · AKHIR</span>
+          </div>
+
+          <div class="letter-picker" id="letterPicker"></div>
+
+          <div class="form-detail-card">
+            <div class="form-detail-top">
+              <div>
+                <span class="eyebrow">HURUF TERPILIH</span>
+                <h3 id="formLetterName">Ba</h3>
+              </div>
+              <span class="join-badge" id="joinBadge">Bisa menyambung</span>
+            </div>
+
+            <div class="form-examples" id="formExamples" dir="rtl"></div>
+
+            <div class="form-explanation">
+              <div class="large-letter" id="selectedLetterArabic" dir="rtl">بَ</div>
+              <div>
+                <strong id="formRuleTitle">Bentuk huruf Ba</strong>
+                <p id="formRuleDescription">Ba dapat menyambung dengan huruf sebelum dan sesudahnya.</p>
+                <p class="makhraj-text"><strong>Makhraj:</strong> <span id="formMakhraj">Kedua bibir dirapatkan.</span></p>
+              </div>
+            </div>
+
+            <button class="play-button" id="playSelectedLetter">▶ Dengarkan Bunyi</button>
+          </div>
+
+          <div class="joining-info">
+            <div class="joining-info-icon">!</div>
+            <div>
+              <strong>Ingat 6 huruf yang tidak menyambung ke kiri</strong>
+              <p>ا د ذ ر ز و — Huruf ini dapat menyambung dengan huruf sebelumnya dari sebelah kanan, tetapi tidak menyambung ke huruf sesudahnya di sebelah kiri.</p>
+              <div class="nonjoin-letters" dir="rtl">
+                <span>ا</span><span>د</span><span>ذ</span><span>ر</span><span>ز</span><span>و</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MODE 2: LEMBARAN BACA -->
+        <section class="tab-panel" id="rowsTab">
+          <div class="section-intro">
+            <div>
+              <h3>Latihan Baris Sambung</h3>
+              <p>Bacalah rangkaian dari kanan ke kiri secara langsung.</p>
+            </div>
+            <span class="mini-label">LATIHAN RTL</span>
+          </div>
+
+          <div class="practice-toolbar">
+            <label class="toggle-control">
+              <input type="checkbox" id="hideGuide">
+              <span class="toggle-ui"></span>
+              <span>Mode Baca Murni</span>
+            </label>
+            <button class="primary-button" id="playOneRow">▶ Putar 1 Baris</button>
+          </div>
+
+          <div class="row-selector" id="rowSelector"></div>
+          <div class="reading-sheet">
+            <div class="sheet-label">
+              <span>LEMBAR LATIHAN</span>
+              <span id="sheetPage">01</span>
+            </div>
+            <div id="readingRows" class="reading-rows"></div>
+          </div>
+
+          <p class="practice-note">
+            Klik satu rangkaian untuk mendengarkan simulasi bacaannya. Perhatikan bentuk huruf dan tempat terputusnya sambungan.
+          </p>
+        </section>
+
+        <!-- MODE 3: PENDEK DAN PANJANG -->
+        <section class="tab-panel" id="lengthTab">
+          <div class="section-intro">
+            <div>
+              <h3>Latihan Pendek & Panjang</h3>
+              <p>Bandingkan bunyi fathah biasa dengan fathah yang diikuti alif.</p>
+            </div>
+            <span class="mini-label">1 & 2 KETUKAN</span>
+          </div>
+
+          <div class="length-intro">
+            <div class="length-symbol">١</div>
+            <div>
+              <strong>Bacaan pendek</strong>
+              <p>Fathah dibaca singkat, satu ketukan.</p>
+            </div>
+          </div>
+
+          <div id="lengthPairs" class="length-pairs"></div>
+
+          <div class="length-intro long-intro">
+            <div class="length-symbol">٢</div>
+            <div>
+              <strong>Bacaan panjang sederhana</strong>
+              <p>Fathah diikuti alif dibaca lebih panjang, dua ketukan.</p>
+            </div>
+          </div>
+
+          <div class="beat-demo">
+            <div class="beat-example">
+              <span class="arabic" dir="rtl">بَا</span>
+              <span class="beat-label">Panjang</span>
+            </div>
+            <div class="beat-visual" id="beatVisual">
+              <span class="beat-dot"></span>
+              <span class="beat-dot"></span>
+            </div>
+            <button class="primary-button" id="playBeat">▶ Dengarkan Perbandingan</button>
+          </div>
+
+          <p class="practice-note">
+            Ketukan adalah alat bantu awal untuk merasakan perbedaan durasi. Dengarkan contoh guru agar panjang bacaan tetap tepat.
+          </p>
+        </section>
+
+        <div class="lesson-footer">
+          <button class="secondary-button" id="previousChapter">← Bab Sebelumnya</button>
+          <div class="footer-progress">
+            <span id="footerStatus">Bab 1 dari 6</span>
+            <button class="complete-button" id="completeChapter">Tandai Selesai & Lanjut →</button>
+          </div>
+        </div>
+
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 NgajiYuk · Belajar Mengaji dengan Mudah dan Menyenangkan</p>
+  </footer>
+
+  <script src="iqro_2.js"></script>
+</body>
+</html>

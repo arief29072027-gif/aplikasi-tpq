@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0D4A3A">
+
+  <title>Belajar Iqro' Jilid 1 | NgajiYuk</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="iqro_1.css">
+</head>
+
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">ن</div>
+      <div>
+        <h1>Ngaji<span>Yuk</span></h1>
+        <small>Teman Belajar Al-Qur'an</small>
+      </div>
+    </div>
+
+    <a href="halaman_1.html" class="back-link">
+      ← Pilihan Tingkat iqro'
+    </a>
+  </header>
+
+  <main class="container">
+
+    <!-- HEADER MATERI -->
+    <section class="page-heading">
+      <div>
+        <span class="eyebrow">PROGRAM BELAJAR</span>
+        <h2>Iqro' Jilid 1</h2>
+        <p>Pengenalan Huruf Hijaiyah & Harakat Fathah</p>
+      </div>
+
+      <div class="level-badge">
+        <span>📖</span>
+        <div>
+          <strong>TINGKAT DASAR</strong>
+          <small>Mulai dari awal</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRESS -->
+    <section class="progress-card">
+      <div class="progress-info">
+        <strong>Progress Pembelajaran</strong>
+        <span id="progressText">0 dari 7 bab selesai</span>
+      </div>
+
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </section>
+
+    <!-- PANDUAN -->
+    <section class="guide-banner">
+      <div class="guide-icon">✦</div>
+      <div>
+        <h3>Baca langsung tanpa dieja, pendek, dan jelas.</h3>
+        <p>
+          Contoh: بَ langsung dibaca dengan bunyi pendek.
+          Tidak perlu menyebut nama huruf dan nama harakat saat membaca.
+        </p>
+      </div>
+    </section>
+
+    <!-- LAYOUT -->
+    <section class="learning-layout">
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <div class="sidebar-heading">
+          <h3>Daftar Materi</h3>
+          <span>7 Bab</span>
+        </div>
+
+        <div id="chapterList" class="chapter-list"></div>
+
+        <div class="sidebar-note">
+          <span>💡</span>
+          <p>
+            Ulangi setiap latihan sampai bacaan benar dan lancar.
+          </p>
+        </div>
+      </aside>
+
+      <!-- KONTEN BELAJAR -->
+      <section class="learning-content">
+
+        <div class="chapter-heading">
+          <div>
+            <span class="eyebrow" id="chapterNumber">BAB 1</span>
+            <h2 id="chapterTitle">Huruf Awal</h2>
+            <p id="chapterDescription"></p>
+          </div>
+
+          <span class="chapter-status" id="chapterStatus">
+            Belum selesai
+          </span>
+        </div>
+
+        <!-- TAB -->
+        <div class="tabs">
+          <button class="tab-button active" data-tab="letters">
+            Kartu Huruf
+          </button>
+
+          <button class="tab-button" data-tab="rows">
+            Latihan Baris
+          </button>
+
+          <button class="tab-button" data-tab="compare">
+            Huruf Mirip
+          </button>
+        </div>
+
+        <!-- TAB 1 -->
+        <div class="tab-content active" id="lettersTab">
+
+          <div class="section-title">
+            <div>
+              <h3>Kenali Huruf Hijaiyah</h3>
+              <p>Pilih huruf untuk melihat penjelasan dan mendengarkan bunyinya.</p>
+            </div>
+          </div>
+
+          <div class="letter-grid" id="letterGrid"></div>
+
+          <div class="letter-detail" id="letterDetail">
+            <div class="detail-symbol arabic" id="detailSymbol">بَ</div>
+
+            <div class="detail-info">
+              <span class="eyebrow">INFORMASI HURUF</span>
+              <h3 id="detailName">Ba</h3>
+
+              <p>
+                <strong>Cara baca:</strong>
+                <span id="detailSound">ba</span>
+              </p>
+
+              <p>
+                <strong>Makhraj:</strong>
+                <span id="detailMakhraj"></span>
+              </p>
+
+              <button class="primary-button" id="hearLetter">
+                ▶ Dengarkan Pelafalan
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2 -->
+        <div class="tab-content" id="rowsTab">
+
+          <div class="section-title">
+            <div>
+              <h3>Lembar Latihan Membaca</h3>
+              <p>Bacalah huruf dari kanan ke kiri.</p>
+            </div>
+
+            <button class="secondary-button" id="toggleGuide">
+              Mode Uji Baca
+            </button>
+          </div>
+
+          <div class="reading-list" id="readingList"></div>
+
+          <div class="info-note">
+            <strong>Perhatikan!</strong>
+            Bacalah setiap huruf dengan bunyi pendek sesuai harakat
+            fathah. Jangan memanjangkan bunyi.
+          </div>
+        </div>
+
+        <!-- TAB 3 -->
+        <div class="tab-content" id="compareTab">
+
+          <div class="section-title">
+            <div>
+              <h3>Latihan Pembeda Huruf</h3>
+              <p>Kenali perbedaan bentuk dan tempat keluarnya huruf.</p>
+            </div>
+          </div>
+
+          <div class="comparison-grid" id="comparisonGrid"></div>
+
+          <div class="record-card">
+            <div>
+              <span class="record-icon">🎙️</span>
+              <h3>Latihan Ucap dan Rekam Suara</h3>
+              <p>
+                Coba baca huruf di atas, kemudian rekam suaramu
+                untuk didengarkan kembali.
+              </p>
+            </div>
+
+            <div class="record-status">
+              <span id="recordDot"></span>
+              <span id="recordStatus">Belum merekam</span>
+            </div>
+
+            <div class="record-actions">
+              <button class="primary-button" id="startRecord">
+                ● Mulai Rekam
+              </button>
+
+              <button class="secondary-button" id="stopRecord" disabled>
+                ■ Berhenti
+              </button>
+            </div>
+
+            <audio id="recordedAudio" controls hidden></audio>
+          </div>
+        </div>
+
+        <!-- NAVIGASI -->
+        <div class="bottom-navigation">
+          <button class="secondary-button" id="prevChapter">
+            ← Bab Sebelumnya
+          </button>
+
+          <button class="complete-button" id="completeChapter">
+            Tandai Selesai & Lanjut →
+          </button>
+
+          <button class="secondary-button" id="nextChapter">
+            Bab Berikutnya →
+          </button>
+        </div>
+
+      </section>
+    </section>
+
+    <footer>
+      <p>© 2026 NgajiYuk — Belajar Mengaji dengan Mudah dan Menyenangkan.</p>
+    </footer>
+
+  </main>
+
+  <script src="iqro_1.js"></script>
+</body>
+</html>

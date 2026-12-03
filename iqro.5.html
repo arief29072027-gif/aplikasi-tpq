@@ -1,0 +1,353 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0D4A3A">
+  <title>NgajiYuk | Iqro' Jilid 5</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="iqro.5.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#" aria-label="NgajiYuk">
+    <span class="brand-icon">ن</span>
+    <span>Ngaji<span class="brand-gold">Yuk</span></span>
+  </a>
+
+  <div class="top-title">
+    <strong>Iqro' Jilid 5</strong>
+    <small>Tasydid, Alif Lam & Kelancaran Sambung</small>
+  </div>
+  <button> <a href="halaman_1.html" class="back-link">
+      ← Pilihan Tingkat iqro'
+    </a></button>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <div class="hero-content">
+      <span class="eyebrow">NGajiYuk • PROGRAM BELAJAR</span>
+      <h1>Membaca Al-Qur'an dengan <em>mantap dan lancar.</em></h1>
+      <p class="hero-description">
+        Kenali tasydid, bedakan Alif Lam, latih ghunnah,
+        dan sambungkan bacaan tanpa mengeja.
+      </p>
+      <div class="hero-tags">
+        <span>✦ 6 Bab Pembelajaran</span>
+        <span>✦ 4 Mode Interaktif</span>
+      </div>
+    </div>
+
+    <div class="hero-emblem">
+      <span>٥</span>
+      <small>JILID</small>
+    </div>
+  </section>
+
+  <section class="progress-card">
+    <div class="progress-top">
+      <div>
+        <strong>Progres Belajar Iqro' 5</strong>
+        <small id="progressText">0 dari 6 bab selesai</small>
+      </div>
+      <strong id="progressPercent">0%</strong>
+    </div>
+
+    <div class="progress-track">
+      <div id="progressBar"></div>
+    </div>
+
+    <div class="global-controls">
+      <button class="control-btn" id="colorToggle" type="button">
+        🎨 Warna Hukum: ON
+      </button>
+      <button class="control-btn" id="pureToggle" type="button">
+        📖 Baca Murni: OFF
+      </button>
+      <button class="control-btn" id="themeToggle" type="button">
+        🌙 Mode Malam
+      </button>
+    </div>
+  </section>
+
+  <div class="main-layout">
+
+    <aside class="sidebar">
+      <div class="sidebar-heading">
+        <span class="eyebrow">MATERI BELAJAR</span>
+        <h2>Daftar Bab</h2>
+      </div>
+
+      <nav id="chapterNav" class="chapter-nav" aria-label="Daftar bab"></nav>
+
+      <div class="legend-card">
+        <strong>🎨 Panduan Warna</strong>
+        <div><i class="dot dot-tasydid"></i> Tasydid</div>
+        <div><i class="dot dot-qamari"></i> Qamariyah</div>
+        <div><i class="dot dot-syamsi"></i> Syamsiyah</div>
+        <div><i class="dot dot-ghunnah"></i> Ghunnah</div>
+        <small>Warna merupakan bantuan visual, bukan pengganti pemahaman kaidah.</small>
+      </div>
+    </aside>
+
+    <section class="learning-area">
+
+      <div class="chapter-heading">
+        <div>
+          <span class="eyebrow" id="chapterKicker">BAB 1</span>
+          <h2 id="chapterTitle">Pengenalan Tasydid</h2>
+          <p id="chapterDescription"></p>
+        </div>
+        <span class="chapter-number" id="chapterNumber">١</span>
+      </div>
+
+      <div class="mode-tabs" role="tablist" aria-label="Mode belajar">
+        <button class="mode-tab active" data-mode="reading" type="button" role="tab" aria-selected="true">📖 Lembaran</button>
+        <button class="mode-tab" data-mode="studio" type="button" role="tab" aria-selected="false">🔬 Studio</button>
+        <button class="mode-tab" data-mode="lab" type="button" role="tab" aria-selected="false">〰️ Lab</button>
+        <button class="mode-tab" data-mode="quiz" type="button" role="tab" aria-selected="false">✦ Kuis</button>
+      </div>
+
+      <!-- MODE 1: LEMBARAN -->
+      <section class="mode-panel" id="mode-reading">
+
+        <div class="panel-heading">
+          <div>
+            <span class="eyebrow">MODE MEMBACA</span>
+            <h3>Lembaran Latihan</h3>
+          </div>
+          <span class="pill">Pilih kata untuk belajar</span>
+        </div>
+
+        <div class="sheet-toolbar">
+          <button class="soft-btn" id="previousSheet" type="button">← Baris</button>
+          <strong id="sheetCounter">Baris 1</strong>
+          <button class="soft-btn" id="nextSheet" type="button">Baris →</button>
+        </div>
+
+        <div class="reading-sheet" id="readingSheet" dir="rtl"></div>
+
+        <div class="audio-toolbar">
+          <button class="primary-btn" id="playAll" type="button">▶ Putar Semua</button>
+          <button class="soft-btn" id="playRow" type="button">▶ Putar Baris</button>
+          <button class="soft-btn danger-btn" id="stopAudio" type="button">■ Hentikan</button>
+
+          <label class="speed-control">
+            Kecepatan
+            <select id="speechSpeed">
+              <option value="0.65">Pelan</option>
+              <option value="0.85" selected>Normal</option>
+              <option value="1.05">Lancar</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="inspector">
+          <div class="inspector-head">
+            <span class="eyebrow">INSPECTOR BACAAN</span>
+            <span class="pill" id="inspectorType">Pilih kata</span>
+          </div>
+
+          <div class="inspector-arabic arabic" id="inspectorArabic" dir="rtl">اِخْتَرْ كَلِمَةً</div>
+
+          <p id="inspectorDescription">
+            Klik salah satu bacaan untuk melihat penjelasan.
+          </p>
+
+          <div class="inspector-actions">
+            <button class="soft-btn" id="repeatWord" type="button">↻ Ulangi Kata</button>
+            <button class="primary-btn" id="practiceSpeak" type="button">⏱ Mulai Latihan</button>
+          </div>
+
+          <div class="practice-status" id="practiceStatus" aria-live="polite">
+            Latihan mandiri belum dimulai.
+          </div>
+        </div>
+      </section>
+
+      <!-- MODE 2: STUDIO -->
+      <section class="mode-panel" id="mode-studio" hidden>
+
+        <div class="panel-heading">
+          <div>
+            <span class="eyebrow">STUDIO HURUF</span>
+            <h3>Rontgen Tasydid & Alif Lam</h3>
+          </div>
+          <span class="pill">Bandingkan bacaan</span>
+        </div>
+
+        <div class="studio-block">
+          <h4>A. Perbandingan Tasydid</h4>
+          <p>Tasydid menunjukkan huruf rangkap: huruf pertama sukun dan huruf kedua berharakat.</p>
+
+          <div class="comparison-grid">
+            <button class="compare-card" data-speak="بَ" type="button">
+              <small>TANPA TASYDID</small>
+              <strong class="arabic" dir="rtl">بَ</strong>
+              <span class="latin-hint">Ba</span>
+              <b>▶ Dengarkan</b>
+            </button>
+
+            <button class="compare-card emphasized" data-speak="بَّ" type="button">
+              <small>DENGAN TASYDID</small>
+              <strong class="arabic" dir="rtl">بَّ</strong>
+              <span class="latin-hint">Tekanan konsonan</span>
+              <b>▶ Dengarkan</b>
+            </button>
+
+            <button class="compare-card" data-speak="رَبَ" type="button">
+              <small>BACAAN BIASA</small>
+              <strong class="arabic" dir="rtl">رَبَ</strong>
+              <span class="latin-hint">Ra-ba</span>
+              <b>▶ Dengarkan</b>
+            </button>
+
+            <button class="compare-card emphasized" data-speak="رَبَّ" type="button">
+              <small>BACAAN TASYDID</small>
+              <strong class="arabic" dir="rtl">رَبَّ</strong>
+              <span class="latin-hint">Rab-ba</span>
+              <b>▶ Dengarkan</b>
+            </button>
+          </div>
+
+          <div class="anatomy-card">
+            <strong>🔍 Anatomi Tasydid</strong>
+            <div class="anatomy-flow">
+              <span>Huruf pertama sukun</span>
+              <b>+</b>
+              <span>Huruf kedua berharakat</span>
+              <b>→</b>
+              <strong>Tekanan mantap</strong>
+            </div>
+            <p>Jangan memisahkan huruf dengan jeda. Tekan konsonan secara wajar kemudian lanjutkan harakatnya.</p>
+          </div>
+        </div>
+
+        <div class="studio-block">
+          <h4>B. Alif Lam Qamariyah dan Syamsiyah</h4>
+          <p>Qamariyah: lam dibaca jelas. Syamsiyah: lam melebur ke huruf berikutnya yang bertasydid.</p>
+
+          <div class="comparison-grid">
+            <button class="compare-card qamari-card" data-speak="الْحَمْدُ" type="button">
+              <small>QAMARIYAH</small>
+              <strong class="arabic" dir="rtl">الْحَمْدُ</strong>
+              <span class="latin-hint">Lam dibaca jelas</span>
+              <b>▶ Dengarkan</b>
+            </button>
+
+            <button class="compare-card qamari-card" data-speak="الْكِتَابُ" type="button">
+              <small>QAMARIYAH</small>
+              <strong class="arabic" dir="rtl">الْكِتَابُ</strong>
+              <span class="latin-hint">Lam dibaca jelas</span>
+              <b>▶ Dengarkan</b>
+            </button>
+
+            <button class="compare-card syamsi-card" data-speak="الشَّمْسُ" type="button">
+              <small>SYAMSIYAH</small>
+              <strong class="arabic" dir="rtl">الشَّمْسُ</strong>
+              <span class="latin-hint">Lam melebur</span>
+              <b>▶ Dengarkan</b>
+            </button>
+
+            <button class="compare-card syamsi-card" data-speak="الرَّحْمَٰنُ" type="button">
+              <small>SYAMSIYAH</small>
+              <strong class="arabic" dir="rtl">الرَّحْمَٰنُ</strong>
+              <span class="latin-hint">Lam melebur</span>
+              <b>▶ Dengarkan</b>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- MODE 3: LAB -->
+      <section class="mode-panel" id="mode-lab" hidden>
+
+        <div class="panel-heading">
+          <div>
+            <span class="eyebrow">LAB PELAFALAN</span>
+            <h3>Ghunnah & Sambung Kalimat</h3>
+          </div>
+          <span class="pill">Latihan ritme</span>
+        </div>
+
+        <div class="lab-intro">
+          <div class="wave" id="wave">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <strong id="waveLabel">Pilih kartu latihan</strong>
+          <p>Latih kestabilan dengung Nun dan Mim bertasydid serta kelancaran menyambung kata.</p>
+        </div>
+
+        <h4>Latihan Ghunnah</h4>
+        <div class="lab-grid" id="ghunnahCards"></div>
+
+        <h4>Latihan Sambung Kalimat</h4>
+        <div class="lab-grid" id="sentenceCards"></div>
+
+        <div class="rhythm-card">
+          <span class="eyebrow">PANDUAN LATIHAN</span>
+          <h4>Jaga dengung, jangan terburu-buru</h4>
+          <div class="beats">
+            <span>١</span><span>٢</span>
+          </div>
+          <p>Dua ketukan merupakan alat bantu ritme latihan dasar. Ikuti contoh guru untuk panjang dengung yang tepat.</p>
+          <button class="primary-btn" id="rhythmButton" type="button">▶ Dengarkan Ketukan</button>
+        </div>
+      </section>
+
+      <!-- MODE 4: KUIS -->
+      <section class="mode-panel" id="mode-quiz" hidden>
+
+        <div class="panel-heading">
+          <div>
+            <span class="eyebrow">UJI PEMAHAMAN</span>
+            <h3>Kuis Bab</h3>
+          </div>
+          <span class="pill" id="quizCounter">Soal 1</span>
+        </div>
+
+        <div class="quiz-progress">
+          <div id="quizProgress"></div>
+        </div>
+
+        <div id="quizContent"></div>
+
+        <div class="quiz-actions">
+          <button class="soft-btn" id="restartQuiz" type="button">↻ Ulangi Kuis</button>
+          <strong id="quizScore">Skor: 0</strong>
+        </div>
+      </section>
+
+      <div class="bottom-nav">
+        <button class="soft-btn" id="previousChapter" type="button">← Bab Sebelumnya</button>
+        <strong id="chapterPosition">Bab 1 dari 6</strong>
+        <button class="primary-btn" id="completeChapter" type="button">✓ Tandai Selesai</button>
+        <button class="soft-btn" id="nextChapter" type="button">Bab Berikutnya →</button>
+      </div>
+
+      <div class="completion-banner" id="completionBanner" hidden>
+        <span class="medal">🏅</span>
+        <div>
+          <strong>Masya Allah! Iqro' Jilid 5 selesai!</strong>
+          <p>Seluruh bab telah kamu tandai selesai. Terus tingkatkan ketepatan bacaan bersama guru.</p>
+        </div>
+      </div>
+
+    </section>
+  </div>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="iqro.5.js"></script>
+</body>
+</html>

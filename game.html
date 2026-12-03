@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0D4A3A">
+  <title>NgajiYuk Games hub</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="game.css">
+</head>
+
+<body>
+  <div class="app-shell">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">ن</div>
+        <div>
+          <h2>Ngaji<span>Yuk</span></h2>
+          <small>LEARN • PLAY • GROW</small>
+        </div>
+      </div>
+
+      <div class="sidebar-label">MENU UTAMA</div>
+
+      <nav class="side-nav">
+        <button class="nav-item" data-page="dashboard">
+          <span>⌂</span> Beranda
+        </button>
+        <button class="nav-item" data-page="games">
+          <span>🎮</span> Games Hub
+        </button>
+        <button class="nav-item" data-page="leaderboard">
+          <span>🏆</span> Papan Peringkat
+        </button>
+        <button class="nav-item" data-page="shop">
+          <span>🎁</span> Toko Lencana
+        </button>
+      </nav>
+
+      <div class="sidebar-label">BELAJAR</div>
+
+      <nav class="side-nav">
+        <a class="nav-item" href="halaman_1.html">
+          <span>📚</span> Halaman Belajar
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="mini-profile">
+          <div class="avatar">س</div>
+          <div>
+            <strong>Santri NgajiYuk</strong>
+            <small>Pejuang Ilmu</small>
+          </div>
+        </div>
+        <button class="settings-link" id="settingsButton">⚙ Pengaturan</button>
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Buka menu">☰</button>
+
+        <div>
+          <div class="breadcrumb">NgajiYuk / <strong>Games Hub</strong></div>
+          <h1 id="pageHeading">Games Hub</h1>
+        </div>
+
+        <div class="top-actions">
+          <div class="points-pill">
+            <span>✦</span>
+            <strong id="headerPoints">0</strong>
+            <small>POIN</small>
+          </div>
+          <button class="icon-button" id="themeButton" aria-label="Ganti tema">☾</button>
+        </div>
+      </header>
+
+      <!-- DASHBOARD PAGE -->
+      <section class="page active" id="page-dashboard">
+        <div class="welcome-banner">
+          <div class="welcome-copy">
+            <span class="eyebrow light-eyebrow">ASSALAMUALAIKUM, SANTRI!</span>
+            <h2>Belajar Jadi Lebih Seru<br>Dengan Bermain 🎮</h2>
+            <p>Asah kemampuan membaca Al-Qur'an, memahami tajwid, dan menguasai ilmu bahasa Arab.</p>
+            <button class="gold-button" data-go="games">Mulai Bermain <span>→</span></button>
+          </div>
+          <div class="banner-art" aria-hidden="true">
+            <div class="art-circle">۞</div>
+            <div class="art-star star-one">✦</div>
+            <div class="art-star star-two">✧</div>
+            <div class="art-book">📖</div>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">PROGRES PERMAINAN</span>
+            <h2>Statistik Santri</h2>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <div class="stat-icon green-icon">✦</div>
+            <div><small>Total Poin</small><strong id="dashPoints">0</strong><span>Semangat terus!</span></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon gold-icon">🏆</div>
+            <div><small>Game Dimainkan</small><strong id="dashPlayed">0</strong><span>Total sesi permainan</span></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon purple-icon">🎖</div>
+            <div><small>Lencana Dimiliki</small><strong id="dashBadges">0</strong><span>Koleksi pencapaian</span></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon orange-icon">⭐</div>
+            <div><small>Rekor Terbaik</small><strong id="dashBest">0</strong><span>Skor tertinggi</span></div>
+          </article>
+        </div>
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">PILIH ARENA</span>
+            <h2>Petualangan Belajarmu</h2>
+          </div>
+          <button class="text-button" data-go="games">Lihat semua →</button>
+        </div>
+
+        <div class="game-grid">
+          <article class="game-card iqro-card">
+            <div class="game-art">ا ب ت</div>
+            <span class="game-tag">TINGKAT IQRO'</span>
+            <h3>Iqro' Speed Challenge</h3>
+            <p>Tebak huruf Hijaiyah dan susun potongan huruf secepat mungkin.</p>
+            <button class="game-launch" data-launch="iqro">Mainkan Sekarang →</button>
+          </article>
+
+          <article class="game-card tajwid-card">
+            <div class="game-art">۞</div>
+            <span class="game-tag">TINGKAT AL-QUR'AN</span>
+            <h3>Tajwid Quest</h3>
+            <p>Jadilah detektif tajwid dan susun potongan ayat dengan tepat.</p>
+            <button class="game-launch" data-launch="tajwid">Mainkan Sekarang →</button>
+          </article>
+
+          <article class="game-card kitab-card">
+            <div class="game-art">نحو</div>
+            <span class="game-tag">TINGKAT KITAB</span>
+            <h3>Nahwu-Shorof Arena</h3>
+            <p>Uji kemampuan mengenali isim, fi'il, harf, dan terjemah kitab.</p>
+            <button class="game-launch" data-launch="kitab">Mainkan Sekarang →</button>
+          </article>
+        </div>
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">MISI HARI INI</span>
+            <h2>Target Kecil, Kemajuan Besar</h2>
+          </div>
+        </div>
+
+        <div class="mission-card">
+          <div class="mission-icon">🌙</div>
+          <div class="mission-copy">
+            <strong>Jadilah santri yang konsisten!</strong>
+            <p>Mainkan satu game dan kumpulkan poin untuk membuka lencana baru.</p>
+          </div>
+          <button class="secondary-button" data-go="shop">Lihat hadiah</button>
+        </div>
+      </section>
+
+      <!-- GAMES PAGE -->
+      <section class="page" id="page-games">
+        <div class="page-intro">
+          <span class="eyebrow">PILIH TANTANGANMU</span>
+          <h2>Tiga Arena, Banyak Petualangan!</h2>
+          <p>Setiap permainan dirancang untuk mengasah kemampuan belajar sambil bersenang-senang.</p>
+        </div>
+
+        <div class="game-grid game-grid-large">
+          <article class="game-card iqro-card">
+            <div class="game-card-top">
+              <span class="game-tag">LEVEL 01 • PEMULA</span>
+              <span class="game-emoji">🔤</span>
+            </div>
+            <div class="game-art">بَ تَ ا</div>
+            <h3>Iqro' Speed Challenge</h3>
+            <p>Tebak huruf, kenali bentuk sambung, dan bongkar-pasang potongan huruf Hijaiyah.</p>
+            <ul class="feature-list">
+              <li>✓ Speed Quiz dengan timer</li>
+              <li>✓ Puzzle rangkai huruf</li>
+              <li>✓ 3 nyawa dan rekor terbaik</li>
+              <li>✓ Badge 10 jawaban beruntun</li>
+            </ul>
+            <button class="game-launch" data-launch="iqro">Masuk Arena →</button>
+          </article>
+
+          <article class="game-card tajwid-card">
+            <div class="game-card-top">
+              <span class="game-tag">LEVEL 02 • MENENGAH</span>
+              <span class="game-emoji">📖</span>
+            </div>
+            <div class="game-art">قُلْ هُوَ اللَّهُ</div>
+            <h3>Tajwid Quest</h3>
+            <p>Temukan hukum tajwid, susun potongan ayat, dan cocokkan suara dengan teks.</p>
+            <ul class="feature-list">
+              <li>✓ Detektif tajwid</li>
+              <li>✓ Ayat Builder</li>
+              <li>✓ Audio Murottal Match</li>
+              <li>✓ Sistem poin dan level</li>
+            </ul>
+            <button class="game-launch" data-launch="tajwid">Masuk Arena →</button>
+          </article>
+
+          <article class="game-card kitab-card">
+            <div class="game-card-top">
+              <span class="game-tag">LEVEL 03 • LANJUTAN</span>
+              <span class="game-emoji">📜</span>
+            </div>
+            <div class="game-art">الْكَلَامُ</div>
+            <h3>Nahwu-Shorof Arena</h3>
+            <p>Bedah kalimat Arab, cocokkan arti, dan hadapi tantangan kitab kuning.</p>
+            <ul class="feature-list">
+              <li>✓ Analisis isim, fi'il, dan harf</li>
+              <li>✓ Terjemah kata per kata</li>
+              <li>✓ Boss Level Jurumiyah</li>
+              <li>✓ Harakat terbuka bertahap</li>
+            </ul>
+            <button class="game-launch" data-launch="kitab">Masuk Arena →</button>
+          </article>
+        </div>
+      </section>
+
+      <!-- GAME ARENA -->
+      <section class="page" id="page-arena">
+        <div class="arena-top">
+          <button class="back-button" id="backToGames">← Kembali ke Games</button>
+          <span class="arena-label" id="arenaLabel">ARENA IQRO'</span>
+        </div>
+
+        <div class="arena-header">
+          <div>
+            <span class="eyebrow">TANTANGAN SANTRI</span>
+            <h2 id="arenaTitle">Iqro' Speed Challenge</h2>
+            <p id="arenaDescription">Uji kecepatan dan ketepatanmu.</p>
+          </div>
+          <div class="arena-level" id="arenaLevel">LEVEL 1</div>
+        </div>
+
+        <div class="arena-stats">
+          <div class="arena-stat"><small>SKOR</small><strong id="gameScore">0</strong></div>
+          <div class="arena-stat"><small>WAKTU</small><strong id="gameTimer">20</strong></div>
+          <div class="arena-stat"><small>NYAWA</small><strong id="gameLives">❤️❤️❤️</strong></div>
+          <div class="arena-stat"><small>REKOR</small><strong id="gameHighScore">0</strong></div>
+        </div>
+
+        <div class="arena-tabs" id="arenaTabs">
+          <button class="arena-tab active" data-mode="speed">⚡ Speed Quiz</button>
+          <button class="arena-tab" data-mode="puzzle">🧩 Puzzle</button>
+        </div>
+
+        <div class="game-panel">
+          <div class="game-progress-line"><span id="gameProgress"></span></div>
+          <div id="gameContent"></div>
+        </div>
+
+        <div class="arena-footer">
+          <span>✦ Setiap jawaban benar menambah poin.</span>
+          <button class="sound-toggle" id="soundToggle">🔊 Suara Aktif</button>
+        </div>
+      </section>
+
+      <!-- LEADERBOARD -->
+      <section class="page" id="page-leaderboard">
+        <div class="page-intro">
+          <span class="eyebrow">HALL OF FAME</span>
+          <h2>Papan Peringkat Santri 🏆</h2>
+          <p>Catat pencapaian dan jadilah santri yang semakin rajin belajar.</p>
+        </div>
+        <div class="leaderboard-card">
+          <div class="leaderboard-head">
+            <h3>Top Santri</h3>
+            <span class="live-label">● DATA PERANGKAT INI</span>
+          </div>
+          <div id="leaderboardList"></div>
+          <div class="leaderboard-note">Peringkat disimpan secara lokal di browser. Belum tersinkronisasi dengan perangkat santri lain.</div>
+        </div>
+      </section>
+
+      <!-- SHOP -->
+      <section class="page" id="page-shop">
+        <div class="page-intro">
+          <span class="eyebrow">REWARD CENTER</span>
+          <h2>Toko Lencana Santri 🎁</h2>
+          <p>Tukarkan poin latihan untuk membuka lencana spesial.</p>
+        </div>
+        <div class="shop-balance">
+          <span>Saldo poinmu</span>
+          <strong>✦ <span id="shopPoints">0</span> Poin</strong>
+        </div>
+        <div class="shop-grid" id="shopGrid"></div>
+      </section>
+
+      <!-- SETTINGS MODAL -->
+      <div class="modal-overlay hidden" id="settingsModal">
+        <div class="modal-card">
+          <button class="modal-close" id="closeSettings">×</button>
+          <span class="eyebrow">PENGATURAN</span>
+          <h2>Atur Pengalaman Bermain</h2>
+
+          <label class="setting-row">
+            <span><strong>Mode Gelap</strong><small>Gunakan tema emerald gelap</small></span>
+            <input type="checkbox" id="darkSetting">
+          </label>
+
+          <label class="setting-row">
+            <span><strong>Efek Suara</strong><small>Suara saat menjawab</small></span>
+            <input type="checkbox" id="soundSetting" checked>
+          </label>
+
+          <label class="setting-row">
+            <span><strong>Animasi</strong><small>Efek gerakan pada permainan</small></span>
+            <input type="checkbox" id="animationSetting" checked>
+          </label>
+
+          <button class="primary-button full-button" id="saveSettings">Simpan Pengaturan</button>
+          <button class="danger-button full-button" id="resetData">Reset seluruh progres</button>
+        </div>
+      </div>
+
+      <!-- TOAST -->
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+      <footer class="footer">
+        <span>© 2026 NgajiYuk Games Hub</span>
+        <span>Belajar • Bermain • Berkah</span>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0D4A3A">
+  <title>NgajiYuk | Iqro' Jilid 6</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="iqro.6.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="NgajiYuk beranda">
+      <span class="brand-icon">ن</span>
+      <span><b>NgajiYuk</b><small>Teman Belajar Mengaji</small></span>
+    </a>
+
+    <div class="book-title">
+      <span class="jilid">٦</span>
+      <span><b>Iqro' Jilid 6</b><small>Final Learning Journey</small></span>
+    </div>
+
+    <div class="top-actions">
+      <a href="halaman_1.html"><div class="points"><span></span><b id="points"></b><small>← Pilihan tingkat iqro'</small></div></a>
+      <button id="settingsButton" class="round-btn" type="button" aria-label="Pengaturan">⚙</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-card">
+      <div class="hero-copy">
+        <span class="eyebrow">THE FINAL CHAPTER · IQRO' SERIES</span>
+        <h1>Selangkah menuju<br><span>bacaan Al-Qur'an.</span></h1>
+        <p>Latih kelancaran, ketepatan panjang bacaan, serta kepekaan terhadap waqaf dan washal.</p>
+        <div class="hero-tags">
+          <span>✓ Baca langsung</span><span>✓ Jaga ketukan</span><span>✓ Kenali tanda</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-circle"></div>
+        <div class="art-book">الْقُرْآنُ</div>
+        <span class="art-star star-one">✦</span>
+        <span class="art-star star-two">✧</span>
+        <span class="art-label">IQRO' 06</span>
+      </div>
+      <div class="hero-progress">
+        <div class="progress-info">
+          <span>Progres perjalananmu</span>
+          <b id="progressPercent">0%</b>
+        </div>
+        <div class="progress-track"><div id="progressBar"></div></div>
+        <div class="progress-info bottom-info">
+          <small id="progressText">0 dari 6 bab selesai</small>
+          <small id="streakText">Terus semangat belajar!</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-controls">
+      <button id="colorToggle" class="setting-chip active" type="button">🎨 Warna panduan <b>ON</b></button>
+      <button id="pureToggle" class="setting-chip" type="button">📖 Baca murni <b>OFF</b></button>
+      <button id="themeToggle" class="setting-chip" type="button">🌙 Mode malam</button>
+      <button id="soundToggle" class="setting-chip active" type="button">🔊 Audio <b>ON</b></button>
+    </section>
+
+    <div class="main-layout">
+      <aside class="sidebar">
+        <div class="side-title">
+          <div><span class="eyebrow">LEARNING PATH</span><h2>Perjalanan Bab</h2></div>
+          <span class="side-count">06</span>
+        </div>
+        <nav id="chapterNav" class="chapter-nav" aria-label="Daftar bab"></nav>
+
+        <div class="legend-card">
+          <h3>Panduan Warna</h3>
+          <div class="legend-item"><i class="legend-dot flow"></i><span>Alur bacaan</span></div>
+          <div class="legend-item"><i class="legend-dot long"></i><span>Bacaan panjang</span></div>
+          <div class="legend-item"><i class="legend-dot stop"></i><span>Waqaf / berhenti</span></div>
+          <div class="legend-item"><i class="legend-dot special"></i><span>Tanda khusus</span></div>
+          <p>Warna adalah alat bantu belajar, bukan pengganti kaidah tajwid.</p>
+        </div>
+
+        <div class="teacher-card">
+          <span>✦</span>
+          <b>Belajar dengan guru</b>
+          <p>Periksa makhraj, sifat huruf, dan ketepatan waqaf melalui talaqqi.</p>
+        </div>
+      </aside>
+
+      <section class="content-area">
+        <div class="chapter-header">
+          <div>
+            <span id="chapterKicker" class="eyebrow">BAB 01 · IQRO' 6</span>
+            <h2 id="chapterTitle">Rangkaian Ayat & Ketukan Panjang</h2>
+            <p id="chapterDescription">Latih membaca langsung tanpa mengeja.</p>
+          </div>
+          <div class="chapter-emblem"><span id="chapterNumber">01</span><small>CHAPTER</small></div>
+        </div>
+
+        <div class="mode-tabs" role="tablist" aria-label="Mode belajar">
+          <button class="mode-tab active" data-mode="reading" type="button">📖 <span>Lembaran</span></button>
+          <button class="mode-tab" data-mode="studio" type="button">⚖️ <span>Waqaf</span></button>
+          <button class="mode-tab" data-mode="lab" type="button">〰️ <span>Lab Ritme</span></button>
+          <button class="mode-tab" data-mode="quiz" type="button">✦ <span>Evaluasi</span></button>
+        </div>
+
+        <!-- MODE 1 -->
+        <section id="mode-reading" class="mode-panel">
+          <div class="panel-heading">
+            <div><span class="eyebrow">MODE 01 · READING SHEET</span><h3>Lembaran latihan</h3></div>
+            <span class="soft-badge">RTL · Arab</span>
+          </div>
+
+          <div class="reading-tools">
+            <div class="sheet-switch">
+              <button id="previousSheet" class="mini-icon" type="button" aria-label="Baris sebelumnya">‹</button>
+              <span id="sheetCounter">Baris 1 dari 4</span>
+              <button id="nextSheet" class="mini-icon" type="button" aria-label="Baris berikutnya">›</button>
+            </div>
+            <label class="speed-select">Kecepatan
+              <select id="speechSpeed">
+                <option value="0.68">Pelan</option>
+                <option value="0.88" selected>Normal Iqro'</option>
+                <option value="1.05">Lancar</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="reading-paper">
+            <div class="paper-top"><span>لَوْحَةُ التَّدْرِيْبِ</span><span id="paperChapter">١</span></div>
+            <div id="readingSheet" dir="rtl"></div>
+            <div class="paper-bottom"><span>اقْرَأْ بِالتَّأَنِّي وَالتَّرْتِيْلِ</span><span>NGajiYuk</span></div>
+          </div>
+
+          <div class="audio-toolbar">
+            <button id="playRow" class="btn-primary" type="button">▶ Putar baris</button>
+            <button id="playAll" class="btn-outline" type="button">▶▶ Putar semua</button>
+            <button id="stopAudio" class="btn-danger" type="button">■ Hentikan</button>
+          </div>
+
+          <div class="audio-status">
+            <span id="audioStatusDot" class="status-dot"></span>
+            <span id="audioStatus">Audio siap digunakan</span>
+            <span id="audioModeLabel">AR-SA / fallback</span>
+          </div>
+
+          <div class="inspector-card">
+            <div class="inspector-head">
+              <div><span class="eyebrow">READING INSPECTOR</span><h3>Detail bacaan</h3></div>
+              <button id="repeatWord" class="btn-small" type="button">↻ Ulangi</button>
+            </div>
+            <div id="inspectorArabic" class="inspector-arabic arabic" dir="rtl">بِسْمِ اللّٰهِ</div>
+            <span id="inspectorType" class="soft-badge">Rangkaian bacaan</span>
+            <p id="inspectorDescription">Pilih baris latihan untuk melihat panduan.</p>
+            <div class="inspector-meta">
+              <div><small>Fokus latihan</small><b id="inspectorFocus">Kelancaran</b></div>
+              <div><small>Target</small><b id="inspectorTarget">Baca tanpa mengeja</b></div>
+            </div>
+          </div>
+
+          <div class="practice-card">
+            <div class="practice-icon">◷</div>
+            <div class="practice-copy">
+              <b>Latihan mandiri 30 detik</b>
+              <p id="practiceStatus">Baca sendiri, lalu selesaikan sesi untuk mendapatkan poin.</p>
+              <div class="timer-track"><div id="practiceBar"></div></div>
+            </div>
+            <button id="practiceButton" class="btn-primary" type="button">Mulai</button>
+          </div>
+          <p class="footnote">Catatan: suara perangkat dapat berbeda-beda. Ketukan sintetis hanya penanda latihan, bukan contoh pelafalan Al-Qur'an.</p>
+        </section>
+
+        <!-- MODE 2 -->
+        <section id="mode-studio" class="mode-panel hidden">
+          <div class="panel-heading">
+            <div><span class="eyebrow">MODE 02 · WAQAF STUDIO</span><h3>Berhenti atau menyambung?</h3></div>
+            <span class="soft-badge">Compare mode</span>
+          </div>
+          <p class="section-description">Pilih contoh, lalu bandingkan cara membaca ketika berhenti dan ketika disambung.</p>
+          <div class="example-picker">
+            <label for="waqafExample">Pilih contoh latihan</label>
+            <select id="waqafExample">
+              <option value="0">الْعَالَمِينَ — الْعَالَمِينَ الرَّحْمَٰنِ</option>
+              <option value="1">الرَّحِيمِ — الرَّحِيمِ مَالِكِ</option>
+              <option value="2">نَسْتَعِينُ — نَسْتَعِينُ اهْدِنَا</option>
+            </select>
+          </div>
+          <div class="compare-grid">
+            <article class="compare-card stop-card">
+              <div class="compare-label"><span class="compare-symbol">Ⅱ</span><span>WAQAF</span></div>
+              <div id="waqafArabic" class="arabic compare-arabic" dir="rtl">الْعَالَمِينْ</div>
+              <h4>Berhenti</h4>
+              <p id="waqafExplanation">Perhatikan perubahan akhir kata ketika berhenti.</p>
+              <button id="playWaqaf" class="btn-primary" type="button">▶ Dengarkan contoh</button>
+            </article>
+            <article class="compare-card continue-card">
+              <div class="compare-label"><span class="compare-symbol">↗</span><span>WASHAL</span></div>
+              <div id="washalArabic" class="arabic compare-arabic" dir="rtl">الْعَالَمِينَ الرَّحْمَٰنِ</div>
+              <h4>Menyambung</h4>
+              <p id="washalExplanation">Harakat akhir dibaca sesuai sambungan ke kata berikutnya.</p>
+              <button id="playWashal" class="btn-primary" type="button">▶ Dengarkan contoh</button>
+            </article>
+          </div>
+          <div class="teacher-note"><b>Catatan penting</b><p>Contoh tampilan adalah alat perbandingan. Cara waqaf dan washal yang tepat tetap mengikuti tanda, konteks, riwayat bacaan, serta bimbingan guru.</p></div>
+          <div class="mini-practice">
+            <h4>Uji pemahamanmu</h4>
+            <p>Ketika bacaan diteruskan ke kata berikutnya, cara membaca akhir kata mengikuti...</p>
+            <div class="mini-choices">
+              <button class="mini-choice" data-studio-answer="0" type="button">Aturan washal</button>
+              <button class="mini-choice" data-studio-answer="1" type="button">Selalu dimatikan</button>
+            </div>
+            <p id="studioFeedback" class="feedback-line" aria-live="polite"></p>
+          </div>
+        </section>
+
+        <!-- MODE 3 -->
+        <section id="mode-lab" class="mode-panel hidden">
+          <div class="panel-heading">
+            <div><span class="eyebrow">MODE 03 · RHYTHM LAB</span><h3>Lab ritme & tanda bacaan</h3></div>
+            <span class="soft-badge">Interactive practice</span>
+          </div>
+          <p class="section-description">Pilih kartu untuk membuka latihan khusus pada bab ini.</p>
+          <div id="labCards" class="lab-grid"></div>
+          <div class="lab-stage">
+            <div class="stage-top"><span class="eyebrow">RHYTHM VISUALIZER</span><span id="beatStatus" class="soft-badge">Siap latihan</span></div>
+            <div id="labArabic" class="arabic lab-arabic" dir="rtl">الرَّحْمَٰنِ الرَّحِيمِ</div>
+            <div id="wave" class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <h4 id="labTitle">Menjaga kestabilan bacaan</h4>
+            <p id="labDescription">Pilih kartu untuk memulai latihan.</p>
+            <div class="beat-controls">
+              <label>Tempo latihan
+                <select id="beatTempo">
+                  <option value="700">Santai</option>
+                  <option value="500" selected>Normal</option>
+                  <option value="350">Cepat</option>
+                </select>
+              </label>
+              <button id="playBeat" class="btn-primary" type="button">♪ Mulai ketukan</button>
+              <button id="stopBeat" class="btn-outline" type="button">■ Stop</button>
+            </div>
+            <p class="footnote">Ketukan hanya membantu kestabilan latihan. Jumlah harakat harus dipelajari melalui kaidah tajwid dan talaqqi, bukan ditentukan oleh metronom.</p>
+          </div>
+        </section>
+
+        <!-- MODE 4 -->
+        <section id="mode-quiz" class="mode-panel hidden">
+          <div class="panel-heading">
+            <div><span class="eyebrow">MODE 04 · FINAL CHECK</span><h3>Evaluasi bab</h3></div>
+            <span class="soft-badge">Instant feedback</span>
+          </div>
+          <div class="quiz-summary">
+            <div><small>Soal</small><b id="quizCounter">1 / 4</b></div>
+            <div><small>Skor bab</small><b id="quizScore">0</b></div>
+            <div><small>Nilai</small><b id="quizPercent">0%</b></div>
+          </div>
+          <div class="quiz-progress"><div id="quizProgress"></div></div>
+          <div id="quizContent"></div>
+          <div class="quiz-footer">
+            <button id="restartQuiz" class="btn-outline" type="button">↻ Ulangi kuis</button>
+          </div>
+          <div id="chapterResult" class="result-card hidden"></div>
+          <div id="graduationCard" class="graduation-card hidden">
+            <div class="graduation-medal">🏅</div>
+            <span class="eyebrow">FINAL ACHIEVEMENT</span>
+            <h3>Alhamdulillah, Iqro' 6 selesai!</h3>
+            <p>Enam bab telah kamu tandai selesai. Teruskan belajar membaca Al-Qur'an dengan tartil bersama guru.</p>
+            <div class="certificate-seal">SIAP MENUJU AL-QUR'AN</div>
+          </div>
+        </section>
+
+        <footer class="bottom-nav">
+          <button id="previousChapter" class="btn-outline" type="button">← Sebelumnya</button>
+          <span id="bottomChapter">Bab 1 dari 6</span>
+          <button id="completeChapter" class="btn-complete" type="button">✓ Tandai selesai</button>
+          <button id="nextChapter" class="btn-primary" type="button">Berikutnya →</button>
+        </footer>
+      </section>
+    </div>
+
+    <footer class="app-footer">
+      <span>نَتَعَلَّمُ الْقُرْآنَ بِالتَّدَرُّجِ</span>
+      <small>NgajiYuk · Iqro' 6 Learning Experience</small>
+    </footer>
+  </main>
+
+  <dialog id="settingsDialog" class="settings-dialog">
+    <form method="dialog">
+      <div class="dialog-head"><h3>Pengaturan belajar</h3><button class="round-btn" aria-label="Tutup">✕</button></div>
+      <p>Atur pengalaman belajar sesuai kenyamananmu.</p>
+      <div class="dialog-setting"><span>Warna panduan</span><button id="dialogColor" class="btn-outline" type="button">ON</button></div>
+      <div class="dialog-setting"><span>Mode baca murni</span><button id="dialogPure" class="btn-outline" type="button">OFF</button></div>
+      <div class="dialog-setting"><span>Mode malam</span><button id="dialogTheme" class="btn-outline" type="button">OFF</button></div>
+      <div class="dialog-setting"><span>Audio</span><button id="dialogSound" class="btn-outline" type="button">ON</button></div>
+      <button id="resetProgress" class="btn-danger reset-button" type="button">Reset seluruh progres</button>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="iqro.6.js"></script>
+</body>
+</html>

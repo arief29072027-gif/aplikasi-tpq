@@ -1,0 +1,441 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0D4A3A">
+  <title>NgajiYuk — Iqro' Jilid 3</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="iqro_3.css">
+</head>
+
+<body>
+
+  <!-- TOP NAVBAR -->
+   <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">ن</div>
+      <div>
+        <h1>Ngaji<span>Yuk</span></h1>
+        <small>Teman Belajar Al-Qur'an</small>
+      </div>
+    </div>
+
+    <a href="halaman_1.html" class="back-link">
+      ← Pilihan Tingkat iqro'
+    </a>
+  </header>
+
+  <main class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-decoration hero-circle-one"></div>
+      <div class="hero-decoration hero-circle-two"></div>
+
+      <div class="hero-content">
+        <div class="hero-label">
+          <span>LEVEL 03</span>
+          <span class="label-divider">✦</span>
+          <span>PROGRAM IQRO'</span>
+        </div>
+
+        <h2>Iqro' Jilid 3</h2>
+        <p class="hero-subtitle">
+          Kasrah, Dhammah & Bacaan Panjang
+        </p>
+
+        <p class="hero-description">
+          Tingkatkan kemampuan membaca dengan mengenali perubahan bunyi,
+          menyambung huruf, dan menjaga panjang bacaan.
+        </p>
+
+        <div class="hero-progress">
+          <div class="progress-info">
+            <span>Perjalanan belajarmu</span>
+            <strong id="progressText">0 dari 6 bab selesai</strong>
+          </div>
+
+          <div class="progress-track">
+            <div class="progress-value" id="progressBar"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-emblem">
+        <div class="emblem-inner">
+          <span class="arabic emblem-arabic">اِقْرَأْ</span>
+          <span class="emblem-caption">BELAJAR BERTAHAP</span>
+          <span class="emblem-star">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEARNING PRINCIPLE -->
+    <section class="principle">
+      <div class="principle-icon">✦</div>
+      <div>
+        <h3>Ingat prinsip membaca Iqro'</h3>
+        <p>
+          Baca langsung bunyinya, bukan mengeja nama harakat.
+          Kenali bunyi <b>a, i, u</b> dan jaga mad selama dua ketukan.
+        </p>
+      </div>
+    </section>
+
+    <!-- MAIN LAYOUT -->
+    <div class="main-layout">
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+
+        <div class="sidebar-heading">
+          <div>
+            <h3>Materi Belajar</h3>
+            <p>Enam tahap pembelajaran</p>
+          </div>
+          <span class="chapter-count">06</span>
+        </div>
+
+        <div class="chapter-list" id="chapterList"></div>
+
+        <div class="daily-card">
+          <div class="daily-icon">☀</div>
+          <h4>Semangat Mengaji!</h4>
+          <p>Belajar sedikit demi sedikit akan membuat bacaan semakin lancar.</p>
+          <div class="daily-decoration">✧</div>
+        </div>
+
+        <div class="achievement-card" id="achievementCard">
+          <div class="achievement-icon">🏆</div>
+          <div>
+            <strong>Pencapaian</strong>
+            <p id="achievementText">Selesaikan semua bab untuk mendapatkan penghargaan.</p>
+          </div>
+        </div>
+
+      </aside>
+
+      <!-- CONTENT -->
+      <section class="learning-content">
+
+        <div class="chapter-header">
+          <div>
+            <div class="chapter-meta">
+              <span id="chapterBadge">BAB 01</span>
+              <span class="meta-dot"></span>
+              <span>IQRO' JILID 3</span>
+            </div>
+
+            <h2 id="chapterTitle">Harakat Kasrah</h2>
+            <p id="chapterDescription">
+              Mengenal bunyi i yang jelas dan pendek.
+            </p>
+          </div>
+
+          <div class="chapter-decoration">✦</div>
+        </div>
+
+        <!-- MODE NAVIGATION -->
+        <nav class="mode-navigation">
+          <button class="mode-button active" data-mode="sheet">
+            <span class="mode-number">01</span>
+            <span>Lembaran</span>
+          </button>
+
+          <button class="mode-button" data-mode="haraka">
+            <span class="mode-number">02</span>
+            <span>Haraka Lab</span>
+          </button>
+
+          <button class="mode-button" data-mode="mad">
+            <span class="mode-number">03</span>
+            <span>Mad Studio</span>
+          </button>
+
+          <button class="mode-button" data-mode="quiz">
+            <span class="mode-number">04</span>
+            <span>Challenge</span>
+          </button>
+        </nav>
+
+        <!-- MODE 1: READING SHEET -->
+        <section class="mode-panel" id="panel-sheet">
+
+          <div class="panel-heading">
+            <div>
+              <span class="section-eyebrow">ARABIC READING</span>
+              <h3>Lembaran Latihan</h3>
+              <p>Baca langsung dari huruf Arab.</p>
+            </div>
+
+            <div class="sheet-actions">
+              <button class="icon-button" id="stopButton" title="Berhenti">■</button>
+              <button class="primary-button small-button" id="playAllButton">▶ Putar Semua</button>
+            </div>
+          </div>
+
+          <div class="sheet-toolbar">
+            <div class="speed-control">
+              <span>Kecepatan</span>
+              <select id="speedSelect">
+                <option value="0.6">Sangat lambat</option>
+                <option value="0.8" selected>Normal</option>
+                <option value="1">Cepat</option>
+              </select>
+            </div>
+
+            <button class="soft-button" id="focusButton">
+              ◎ Spotlight
+            </button>
+
+            <button class="soft-button" id="autoButton">
+              ↻ Auto Reading
+            </button>
+          </div>
+
+          <div class="sheet-paper">
+            <div class="paper-top">
+              <span>NGajiYUK · LATIHAN MEMBACA</span>
+              <span id="paperChapter">HALAMAN 01</span>
+            </div>
+
+            <div id="readingSheet" class="reading-sheet" dir="rtl"></div>
+
+            <div class="paper-bottom">
+              <span>بِسْمِ اللَّهِ</span>
+              <span>LATIHAN IQRO' JILID 3</span>
+            </div>
+          </div>
+
+          <div class="inspector">
+            <div class="inspector-icon">◉</div>
+            <div class="inspector-content">
+              <div class="inspector-heading">
+                <strong>Live Inspector</strong>
+                <span>ANALISIS BACAAN</span>
+              </div>
+
+              <div class="inspector-detail">
+                <div id="inspectorArabic" class="arabic">اِ</div>
+                <div>
+                  <h4 id="inspectorTitle">Pilih bacaan untuk dianalisis</h4>
+                  <p id="inspectorDescription">
+                    Penjelasan harakat dan panjang pendek akan muncul di sini.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- MODE 2: HARAKA LAB -->
+        <section class="mode-panel hidden" id="panel-haraka">
+
+          <div class="panel-heading">
+            <div>
+              <span class="section-eyebrow">VOWEL EXPLORER</span>
+              <h3>Haraka Lab</h3>
+              <p>Eksperimen perubahan bunyi a, i, dan u.</p>
+            </div>
+            <div class="lab-icon">◉</div>
+          </div>
+
+          <div class="lab-card">
+            <div class="lab-topline">
+              <span>HURUF LATIHAN</span>
+              <span class="lab-status">INTERAKTIF</span>
+            </div>
+
+            <div class="letter-selector">
+              <button class="letter-choice active" data-letter="ب">ب</button>
+              <button class="letter-choice" data-letter="ت">ت</button>
+              <button class="letter-choice" data-letter="ج">ج</button>
+              <button class="letter-choice" data-letter="س">س</button>
+              <button class="letter-choice" data-letter="م">م</button>
+              <button class="letter-choice" data-letter="ن">ن</button>
+            </div>
+
+            <div class="lab-display">
+              <div id="labArabic" class="arabic lab-arabic">بَ</div>
+              <div id="labSound" class="lab-sound">BA</div>
+              <p id="labExplanation">Bunyi a pendek dengan fathah.</p>
+              <button id="labSpeakButton" class="primary-button">▶ Dengarkan</button>
+            </div>
+
+            <div class="haraka-selector">
+              <button class="haraka-option active" data-haraka="َ">
+                <span class="arabic">بَ</span>
+                <strong>Fathah</strong>
+                <small>Bunyi A</small>
+              </button>
+
+              <button class="haraka-option" data-haraka="ِ">
+                <span class="arabic">بِ</span>
+                <strong>Kasrah</strong>
+                <small>Bunyi I</small>
+              </button>
+
+              <button class="haraka-option" data-haraka="ُ">
+                <span class="arabic">بُ</span>
+                <strong>Dhammah</strong>
+                <small>Bunyi U</small>
+              </button>
+            </div>
+          </div>
+
+          <div class="articulation-card">
+            <div class="articulation-icon">✦</div>
+            <div>
+              <strong>Panduan Artikulasi</strong>
+              <p id="articulationText">
+                Fathah menghasilkan bunyi a. Buka mulut secara wajar.
+              </p>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- MODE 3: MAD STUDIO -->
+        <section class="mode-panel hidden" id="panel-mad">
+
+          <div class="panel-heading">
+            <div>
+              <span class="section-eyebrow">RHYTHM TRAINING</span>
+              <h3>Mad Rhythm Studio</h3>
+              <p>Kenali perbedaan bacaan pendek dan panjang.</p>
+            </div>
+            <div class="lab-icon">♫</div>
+          </div>
+
+          <div class="mad-selector">
+            <button class="mad-type active" data-type="fathah">Fathah + Alif</button>
+            <button class="mad-type" data-type="kasrah">Kasrah + Ya</button>
+            <button class="mad-type" data-type="dhammah">Dhammah + Wawu</button>
+          </div>
+
+          <div class="mad-comparison">
+
+            <div class="mad-card short">
+              <span class="mad-label">BACAAN PENDEK</span>
+              <div id="shortArabic" class="arabic mad-arabic">بَ</div>
+              <h4>1 Ketukan</h4>
+              <p>Bunyi singkat</p>
+
+              <div class="beat-container" id="shortBeat">
+                <span class="beat-dot"></span>
+              </div>
+
+              <button class="soft-button" id="playShort">▶ Coba Pendek</button>
+            </div>
+
+            <div class="mad-card long">
+              <span class="mad-label">BACAAN PANJANG</span>
+              <div id="longArabic" class="arabic mad-arabic">بَا</div>
+              <h4>2 Ketukan</h4>
+              <p>Bunyi dipanjangkan</p>
+
+              <div class="beat-container" id="longBeat">
+                <span class="beat-dot"></span>
+                <span class="beat-dot"></span>
+              </div>
+
+              <button class="primary-button" id="playLong">▶ Coba Panjang</button>
+            </div>
+
+          </div>
+
+          <div class="rhythm-control">
+            <div>
+              <strong>Tempo Ketukan</strong>
+              <p>Atur kecepatan denyut latihan.</p>
+            </div>
+            <div class="tempo-control">
+              <input type="range" id="tempoRange" min="350" max="1000" step="50" value="500">
+              <span id="tempoLabel">500 ms</span>
+            </div>
+          </div>
+
+          <div class="mad-tip">
+            <strong>✦ Catatan Mad</strong>
+            <p>
+              Mad thabi'i dibaca dua harakat. Visualisasi ini membantu
+              mengatur tempo, bukan menggantikan bimbingan guru.
+            </p>
+          </div>
+
+        </section>
+
+        <!-- MODE 4: QUIZ -->
+        <section class="mode-panel hidden" id="panel-quiz">
+
+          <div class="quiz-top">
+            <div>
+              <span class="section-eyebrow">BRAIN CHALLENGE</span>
+              <h3>Uji Pemahamanmu</h3>
+              <p>Jawab pertanyaan sesuai materi bab ini.</p>
+            </div>
+
+            <div class="score-box">
+              <span>SKOR</span>
+              <strong id="quizScore">0</strong>
+            </div>
+          </div>
+
+          <div class="quiz-progress">
+            <div id="quizProgress"></div>
+          </div>
+
+          <div id="quizContent"></div>
+
+          <div class="quiz-footer">
+            <span id="quizCounter">SOAL 1 / 3</span>
+            <button id="nextQuizButton" class="primary-button" disabled>
+              Berikutnya →
+            </button>
+          </div>
+
+        </section>
+
+        <!-- BOTTOM NAVIGATION -->
+        <div class="bottom-navigation">
+          <button id="previousChapter" class="navigation-button">
+            ← Sebelumnya
+          </button>
+
+          <div class="chapter-indicator" id="chapterIndicator">
+            01 / 06
+          </div>
+
+          <div class="bottom-right">
+            <button id="completeChapter" class="complete-button">
+              ✓ Tandai Selesai
+            </button>
+            <button id="nextChapter" class="navigation-button next">
+              Berikutnya →
+            </button>
+          </div>
+        </div>
+
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">Ngaji<span>Yuk</span></div>
+    <p>Belajar membaca Al-Qur'an dengan bertahap dan menyenangkan.</p>
+    <small>© 2026 NgajiYuk Learning Platform</small>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="iqro.3.js"></script>
+</body>
+</html>

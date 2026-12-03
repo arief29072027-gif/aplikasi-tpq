@@ -1,0 +1,666 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NgajiYuk - Learning Dashboard</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<link rel="stylesheet" href="halaman_1.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+<!-- SIDEBAR -->
+<aside class="sidebar" id="sidebar">
+
+    <div class="brand">
+        <div class="brand-icon"><i data-lucide="book-open"></i></div>
+        <div>
+            <h2>Ngaji<span>yukss</span></h2>
+            <small>ISLAMIC LEARNING</small>
+        </div>
+    </div>
+
+
+    <nav class="side-nav">
+         <button class="nav-item active" data-page="learn">
+            <i data-lucide="book-open"></i>
+            <a href="index.html" style="color: rgb(6, 94, 22);" ><span>Menu Utama</span></a>
+        </button>
+        <button class="nav-item active" data-page="learn">
+            <i data-lucide="book-open"></i>
+            <span>Belajar</span>
+        </button>
+        <a href="game.html"><button class="nav-item" data-page="games">
+            <i data-lucide="gamepad-2"></i>
+            <span>Mini Game</span>
+        </button></a>
+        <button class="nav-item" data-page="exam">
+            <i data-lucide="clipboard-check"></i>
+            <span>Uji Kemampuan</span>
+        </button>
+        <button class="nav-item" data-page="students">
+            <i data-lucide="users"></i>
+            <span>Data Santri</span>
+        </button>
+    </nav>
+
+    <div class="sidebar-bottom">
+        <div class="teacher-profile">
+            <div class="teacher-avatar">👳</div>
+            <div>
+                <strong>Ustadz Arip</strong>
+                <small>Pengajar</small>
+            </div>
+            <i data-lucide="more-horizontal"></i>
+        </div>
+        <p>© 2026 NgajiYuk Platform</p>
+    </div>
+
+</aside>
+
+
+<!-- MAIN CONTENT -->
+<main class="main-content">
+
+    <!-- TOPBAR -->
+    <header class="topbar">
+        <div class="top-left">
+            <button class="mobile-menu" id="mobileMenu">
+                <i data-lucide="menu"></i>
+            </button>
+            <div>
+                <span class="breadcrumb">Dashboard /</span>
+                <strong id="pageTitle">Belajar</strong>
+            </div>
+        </div>
+
+        <div class="top-right">
+            <div class="date-display">
+                <i data-lucide="calendar-days"></i>
+                <span id="todayDate"></span>
+            </div>
+            <button class="notification-btn" title="Notifikasi">
+                <i data-lucide="bell"></i>
+                <span></span>
+            </button>
+            <div class="top-avatar">A</div>
+        </div>
+    </header>
+
+
+    <!-- =================================
+         PAGE 1: BELAJAR
+    ================================== -->
+    <section class="page active" id="learn">
+
+        <div class="welcome-banner">
+            <div>
+                <span class="eyebrow">ASSALAMU'ALAIKUM, USTADZ 👋</span>
+                <h1>Selamat datang di <span>NgajiYuk!</span></h1>
+                <p>Mari dampingi santri menjadi generasi Qur'ani.</p>
+            </div>
+            <div class="welcome-art">☪</div>
+        </div>
+
+        <div class="section-title">
+            <div>
+                <h2>Jenjang Pembelajaran</h2>
+                <p>Pilih tingkat belajar yang ingin dipelajari.</p>
+            </div>
+        </div>
+
+        <div class="level-tabs">
+            <button class="level-tab active" data-level="iqra">
+                <span>01</span>
+                Iqra' Dasar
+            </button>
+            <button class="level-tab" data-level="quran">
+                <span>02</span>
+                Al-Qur'an
+            </button>
+            <button class="level-tab" data-level="kitab">
+                <span>03</span>
+                Al-Qur'an & Kitab
+            </button>
+        </div>
+
+        <!-- LEVEL IQRA -->
+        <div class="level-content active" id="level-iqra">
+
+            <div class="content-heading">
+                <div>
+                    <h3>Belajar Huruf Hijaiyah</h3>
+                    <p>Pilih jilid Iqra' dan pelajari setiap huruf.</p>
+                </div>
+                <span class="status-tag">TINGKAT 1</span>
+            </div>
+
+            <div class="iqra-books" id="iqraBooks">
+                <a href="iqro_1.html"><button class="book-btn active" data-jilid="1">Iqra' 1</button></a>
+                <a href="iqro_2.html"><button class="book-btn" data-jilid="2">Iqra' 2</button></a>
+                <a href="iqro_3.html"><button class="book-btn" data-jilid="3">Iqra' 3</button></a>
+                <a href="iqro.4.html"><button class="book-btn" data-jilid="4">Iqra' 4</button></a>
+                <a href="iqro.5.html"><button class="book-btn" data-jilid="5">Iqra' 5</button></a>
+                <a href="iqro.6.html"><button class="book-btn" data-jilid="6">Iqra' 6</button></a>
+            </div>
+
+            <div class="learning-panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Huruf Hijaiyah</h3>
+                        <p id="iqraDescription">Pengenalan huruf tunggal berharakat fathah.</p>
+                    </div>
+                    <span class="counter" id="letterCounter">28 Huruf</span>
+                </div>
+
+                <div class="letter-grid" id="letterGrid"></div>
+
+                <div class="letter-detail" id="letterDetail">
+                    <div class="selected-letter arabic" id="selectedLetter">اَ</div>
+                    <div class="letter-info">
+                        <span class="section-label">HURUF PILIHAN</span>
+                        <h3 id="letterName">Alif</h3>
+                        <p id="letterSound">Bunyi: A</p>
+                        <p id="letterMakharij">Makharij: Rongga mulut (Al-Jauf) untuk huruf mad.</p>
+                    </div>
+                    <button class="sound-btn" id="letterPlay">
+                        <i data-lucide="volume-2"></i>
+                        Dengarkan
+                    </button>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- LEVEL QURAN -->
+        <div class="level-content" id="level-quran">
+
+            <div class="content-heading">
+                <div>
+                    <h3>Tilawah Al-Qur'an</h3>
+                    <p>Baca ayat, pelajari tajwid, dan pahami artinya.</p>
+                </div>
+                <span class="status-tag">TINGKAT 2</span>
+            </div>
+
+            <div class="quran-select">
+                <div class="field">
+                    <label>Pilih Surah</label>
+                    <select id="surahSelect">
+                        <option value="1">Al-Fatihah</option>
+                        <option value="112">Al-Ikhlas</option>
+                        <option value="113">Al-Falaq</option>
+                        <option value="114">An-Nas</option>
+                        <option value="108">Al-Kautsar</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label>Juz</label>
+                    <select id="juzSelect">
+                        <option>Juz 1</option>
+                        <option>Juz 2</option>
+                        <option>Juz 3</option>
+                        <option>Juz 30</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="quran-card">
+                <div class="quran-card-top">
+                    <div>
+                        <span class="section-label">SURAH PILIHAN</span>
+                        <h3 id="surahName">Al-Ikhlas</h3>
+                        <small id="surahInfo">Surah ke-112 • 4 Ayat</small>
+                    </div>
+                    <div class="quran-mark">
+                        <i data-lucide="book-marked"></i>
+                    </div>
+                </div>
+
+                <div class="verse-container">
+                    <div class="verse-number">AYAT <span id="verseNumber">1</span></div>
+                    <div class="verse arabic" id="verseText">
+                        قُلْ هُوَ اللَّهُ أَحَدٌ
+                    </div>
+                    <div class="tajwid-legend">
+                        <span><i class="dot green-dot"></i> Ghunnah</span>
+                        <span><i class="dot red-dot"></i> Qalqalah</span>
+                        <span><i class="dot gold-dot"></i> Mad</span>
+                        <span><i class="dot blue-dot"></i> Ikhfa</span>
+                    </div>
+                </div>
+
+                <div class="verse-toggles">
+                    <label><input type="checkbox" id="showLatin" checked> Latin</label>
+                    <label><input type="checkbox" id="showTranslation" checked> Terjemahan</label>
+                </div>
+
+                <p class="latin-text" id="latinText">
+                    Qul huwallāhu aḥad.
+                </p>
+                <p class="translation-text" id="translationText">
+                    Katakanlah (Muhammad), Dialah Allah, Yang Maha Esa.
+                </p>
+
+                <div class="verse-controls">
+                    <button class="control-btn" id="prevVerse">
+                        <i data-lucide="chevron-left"></i> Sebelumnya
+                    </button>
+                    <button class="control-btn play-quran" id="quranPlay">
+                        <i data-lucide="play"></i> Putar Ayat
+                    </button>
+                    <button class="control-btn" id="nextVerse">
+                        Selanjutnya <i data-lucide="chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+            <p class="disclaimer">Warna tajwid pada contoh ini merupakan ilustrasi pembelajaran dan perlu diverifikasi dengan mushaf serta guru yang kompeten.</p>
+        </div>
+
+
+        <!-- LEVEL KITAB -->
+        <div class="level-content" id="level-kitab">
+
+            <div class="content-heading">
+                <div>
+                    <h3>Al-Qur'an & Kajian Kitab</h3>
+                    <p>Pelajari tafsir, kosakata, dan dasar gramatika Arab.</p>
+                </div>
+                <span class="status-tag">TINGKAT 3</span>
+            </div>
+
+            <div class="split-view">
+
+                <div class="study-card">
+                    <div class="study-card-title">
+                        <div>
+                            <span class="section-label">AL-QUR'AN</span>
+                            <h3>Surah Al-Ikhlas Ayat 1</h3>
+                        </div>
+                        <i data-lucide="book-open"></i>
+                    </div>
+
+                    <div class="arabic study-verse">
+                        قُلْ هُوَ اللَّهُ أَحَدٌ
+                    </div>
+
+                    <div class="word-translation">
+                        <div><strong>قُلْ</strong><span>Katakanlah</span></div>
+                        <div><strong>هُوَ</strong><span>Dia</span></div>
+                        <div><strong>اللَّهُ</strong><span>Allah</span></div>
+                        <div><strong>أَحَدٌ</strong><span>Maha Esa</span></div>
+                    </div>
+                </div>
+
+                <div class="study-card kitab-card">
+                    <div class="study-card-title">
+                        <div>
+                            <span class="section-label">KAJIAN KITAB</span>
+                            <h3 id="kitabTitle">Tafsir Jalalain</h3>
+                        </div>
+                        <i data-lucide="scroll-text"></i>
+                    </div>
+
+                    <select id="kitabSelect">
+                        <option value="jalalain">Tafsir Jalalain</option>
+                        <option value="nahwu">Nahwu Dasar</option>
+                        <option value="shorof">Shorof Dasar</option>
+                    </select>
+
+                    <div class="arabic kitab-text" id="kitabText">
+                        قُلْ هُوَ اللَّهُ أَحَدٌ أَيْ قُلْ يَا مُحَمَّدُ هُوَ اللَّهُ الْوَاحِدُ
+                    </div>
+
+                    <div class="kitab-toggle">
+                        <button class="toggle-btn active" data-script="harakat">Berharakat</button>
+                        <button class="toggle-btn" data-script="gundul">Arab Gundul</button>
+                    </div>
+
+                    <p class="kitab-meaning" id="kitabMeaning">
+                        Penjelasan: Katakanlah wahai Muhammad, Dialah Allah Yang Maha Esa.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="grammar-box">
+                <h3><i data-lucide="languages"></i> Pengenalan Tarkib</h3>
+                <div class="grammar-grid">
+                    <div><strong>قُلْ</strong><span>Fi'il Amr</span></div>
+                    <div><strong>هُوَ</strong><span>Dhamir Munfashil</span></div>
+                    <div><strong>اللَّهُ</strong><span>Isim</span></div>
+                    <div><strong>أَحَدٌ</strong><span>Khabar</span></div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         PAGE 2: MINI GAME
+    ================================== -->
+    <section class="page" id="games">
+
+        <div class="page-intro">
+            <span class="section-label">LEARNING BY PLAYING</span>
+            <h1>Belajar Sambil <span>Bermain!</span></h1>
+            <p>Asah kemampuan dengan permainan edukatif Islami.</p>
+        </div>
+
+        <div class="game-scorebar">
+            <div><i data-lucide="trophy"></i><strong id="gameScore">0</strong><small> Poin</small></div>
+            <div><span>❤️❤️❤️</span><small id="gameLives">3 Nyawa</small></div>
+            <div><i data-lucide="flame"></i><strong id="gameStreak">0</strong><small> Streak</small></div>
+        </div>
+
+        <div class="game-level-tabs">
+            <button class="game-level active" data-game="iqra">Iqra'</button>
+            <button class="game-level" data-game="quran">Al-Qur'an</button>
+            <button class="game-level" data-game="kitab">Kitab</button>
+        </div>
+
+        <div class="game-card">
+            <div class="game-card-header">
+                <div>
+                    <span class="section-label">MINI GAME</span>
+                    <h2 id="gameTitle">Tebak Huruf Hijaiyah</h2>
+                </div>
+                <span class="question-count" id="questionCount">Soal 1</span>
+            </div>
+
+            <div class="game-question">
+                <p id="gameInstruction">Pilih huruf yang berbunyi "Ba".</p>
+                <div class="game-arabic arabic" id="gamePrompt">بَ</div>
+                <button class="listen-game" id="gameListen">
+                    <i data-lucide="volume-2"></i> Dengarkan Petunjuk
+                </button>
+            </div>
+
+            <div class="game-options" id="gameOptions"></div>
+
+            <div class="game-feedback" id="gameFeedback">
+                Pilih jawaban yang menurutmu benar.
+            </div>
+
+            <button class="btn-primary full-btn" id="nextGame">
+                Soal Berikutnya <i data-lucide="arrow-right"></i>
+            </button>
+
+            <button class="btn-secondary full-btn" id="resetGame">
+                Ulangi Permainan
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         PAGE 3: EVALUASI
+    ================================== -->
+    <section class="page" id="exam">
+
+        <div class="page-intro">
+            <span class="section-label">EVALUATION CENTER</span>
+            <h1>Uji Kemampuan <span>Santri</span></h1>
+            <p>Ukur pemahaman sebelum melanjutkan ke tingkat berikutnya.</p>
+        </div>
+
+        <div class="exam-packages">
+            <button class="exam-package active" data-exam="iqra">
+                <i data-lucide="book-open"></i>
+                <strong>Ujian Iqra'</strong>
+                <small>Dasar Hijaiyah</small>
+            </button>
+            <button class="exam-package" data-exam="quran">
+                <i data-lucide="book-marked"></i>
+                <strong>Ujian Tilawah</strong>
+                <small>Bacaan & Tajwid</small>
+            </button>
+            <button class="exam-package" data-exam="kitab">
+                <i data-lucide="scroll-text"></i>
+                <strong>Ujian Kitab</strong>
+                <small>Nahwu & Shorof</small>
+            </button>
+        </div>
+
+        <div class="exam-card">
+            <div class="exam-card-header">
+                <div>
+                    <span class="section-label">UJIAN INTERAKTIF</span>
+                    <h2 id="examTitle">Ujian Iqra' Dasar</h2>
+                </div>
+                <span class="exam-timer" id="examTimer">15:00</span>
+            </div>
+
+            <div class="exam-progress">
+                <div id="examProgressBar"></div>
+            </div>
+
+            <div class="exam-question">
+                <span id="examNumber">PERTANYAAN 1 DARI 5</span>
+                <h3 id="examQuestion">Manakah huruf Ba dengan harakat fathah?</h3>
+                <button class="listen-game" id="examListen">
+                    <i data-lucide="volume-2"></i> Dengarkan Audio
+                </button>
+            </div>
+
+            <div class="exam-options" id="examOptions"></div>
+
+            <button class="btn-primary full-btn" id="nextExam">
+                Jawab & Lanjutkan
+            </button>
+
+            <div class="exam-result" id="examResult">
+                <div class="result-icon">🏆</div>
+                <h2>Evaluasi Selesai!</h2>
+                <div class="result-score" id="finalScore">0</div>
+                <p id="resultNote">Hasil evaluasi santri.</p>
+                <div class="result-actions">
+                    <button class="btn-primary" id="retryExam">Ulangi Ujian</button>
+                    <button class="btn-secondary" id="certificateBtn">Klaim Sertifikat</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="record-card">
+            <div>
+                <span class="section-label">SIMULASI SETORAN</span>
+                <h3>Rekam Bacaan Santri</h3>
+                <p>Rekam suara untuk latihan dan evaluasi bacaan.</p>
+            </div>
+
+            <div class="record-verse arabic">
+                بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+            </div>
+
+            <div class="waveform" id="waveform">
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+            </div>
+
+            <div class="record-controls">
+                <button class="record-button" id="recordButton">
+                    <i data-lucide="mic"></i> Mulai Rekam
+                </button>
+                <span id="recordStatus">Belum ada rekaman</span>
+            </div>
+
+            <audio id="recordedAudio" controls hidden></audio>
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         PAGE 4: DATA SANTRI
+    ================================== -->
+    <section class="page" id="students">
+
+        <div class="page-intro student-intro">
+            <div>
+                <span class="section-label">STUDENT MANAGEMENT</span>
+                <h1>Data & <span>Absensi Santri</span></h1>
+                <p>Kelola perkembangan dan kehadiran santri.</p>
+            </div>
+            <button class="btn-primary" id="addStudent">
+                <i data-lucide="user-plus"></i> Tambah Santri
+            </button>
+        </div>
+
+        <div class="student-stats">
+            <div class="stat-card">
+                <div class="stat-icon"><i data-lucide="users"></i></div>
+                <small>Total Santri Aktif</small>
+                <h2 id="totalStudents">0</h2>
+                <span>Terdaftar</span>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon gold-stat"><i data-lucide="calendar-check"></i></div>
+                <small>Kehadiran Hari Ini</small>
+                <h2 id="attendancePercent">0%</h2>
+                <span id="attendanceCount">0 Santri Hadir</span>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon blue-stat"><i data-lucide="book-open"></i></div>
+                <small>Tingkat Iqra'</small>
+                <h2 id="iqraCount">0</h2>
+                <span>Santri</span>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon purple-stat"><i data-lucide="graduation-cap"></i></div>
+                <small>Tingkat Lanjutan</small>
+                <h2 id="advancedCount">0</h2>
+                <span>Al-Qur'an & Kitab</span>
+            </div>
+        </div>
+
+        <div class="attendance-panel">
+
+            <div class="attendance-heading">
+                <div>
+                    <h2>Daftar Santri</h2>
+                    <p>Atur status kehadiran setiap santri.</p>
+                </div>
+                <button class="btn-primary" id="saveAttendance">
+                    <i data-lucide="save"></i> Simpan Absensi
+                </button>
+            </div>
+
+            <div class="table-filters">
+                <div class="search-box">
+                    <i data-lucide="search"></i>
+                    <input type="text" id="searchStudent" placeholder="Cari nama santri...">
+                </div>
+
+                <select id="filterLevel">
+                    <option value="all">Semua Tingkat</option>
+                    <option value="iqra">Iqra'</option>
+                    <option value="quran">Al-Qur'an</option>
+                    <option value="kitab">Kitab</option>
+                </select>
+
+                <input type="date" id="attendanceDate">
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Santri</th>
+                            <th>Tingkat</th>
+                            <th>Progres</th>
+                            <th>Status Kehadiran</th>
+                            <th>Detail</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentTable"></tbody>
+                </table>
+            </div>
+
+            <div class="table-footer">
+                <span id="tableInfo">Menampilkan data santri</span>
+                <button class="btn-secondary" id="resetAttendance">
+                    Reset Filter
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+</div>
+
+
+<!-- MODAL DETAIL SANTRI -->
+<div class="modal-overlay" id="detailModal">
+    <div class="modal">
+        <button class="modal-close" data-close="detailModal">
+            <i data-lucide="x"></i>
+        </button>
+        <span class="section-label">PROFIL SANTRI</span>
+        <h2 id="detailName">Nama Santri</h2>
+        <div id="detailContent"></div>
+        <button class="btn-primary full-btn" data-close="detailModal">Tutup</button>
+    </div>
+</div>
+
+
+<!-- MODAL TAMBAH SANTRI -->
+<div class="modal-overlay" id="addModal">
+    <div class="modal">
+        <button class="modal-close" data-close="addModal">
+            <i data-lucide="x"></i>
+        </button>
+        <span class="section-label">PENDAFTARAN SANTRI</span>
+        <h2>Tambah Santri Baru</h2>
+
+        <form id="studentForm">
+            <label>Nama Lengkap</label>
+            <input type="text" id="newName" required placeholder="Nama santri">
+
+            <label>Jenjang Belajar</label>
+            <select id="newLevel">
+                <option value="iqra">Iqra'</option>
+                <option value="quran">Al-Qur'an</option>
+                <option value="kitab">Kitab</option>
+            </select>
+
+            <label>Nomor HP Wali Santri</label>
+            <input type="tel" id="newPhone" placeholder="08xxxxxxxxxx">
+
+            <button class="btn-primary full-btn" type="submit">
+                Simpan Data Santri
+            </button>
+        </form>
+    </div>
+</div>
+
+
+<!-- NOTIFICATION -->
+<div class="toast" id="toast"></div>
+
+
+<script src="halaman_1.js"></script>
+<script>
+    lucide.createIcons();
+</script>
+
+</body>
+</html>

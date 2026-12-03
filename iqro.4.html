@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d4a3a">
+  <title>NgajiYuk - Belajar Iqro' 4</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="iqro.4.css">
+</head>
+<body>
+
+  <div class="app-shell">
+
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-icon">ن</div>
+        <div>
+          <h2>NgajiYuk<span>.</span></h2>
+          <small>Teman belajar mengaji</small>
+        </div>
+      </div>
+
+      <div class="profile-mini">
+        <div class="avatar">س</div>
+        <div>
+          <strong>Santri Hebat</strong>
+          <small>Pejuang Iqro' 4</small>
+        </div>
+      </div>
+
+      <p class="nav-label">MENU BELAJAR</p>
+      <nav class="side-nav">
+        <button class="nav-item active" data-section="home">
+          <span>⌂</span> Beranda
+        </button>
+        <button class="nav-item" data-section="materi">
+          <span>▤</span> Materi Iqro' 4
+        </button>
+        <button class="nav-item" data-section="sambung">
+          <span>✣</span> Sambung Huruf
+        </button>
+        <button class="nav-item" data-section="latihan">
+          <span>◉</span> Latihan Membaca
+        </button>
+        <button class="nav-item" data-section="kuis">
+          <span>✎</span> Kuis Pintar
+        </button>
+        <button class="nav-item" data-section="pencapaian">
+          <span>♜</span> Pencapaian
+        </button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="side-tip">
+          <span class="tip-icon">✦</span>
+          <strong>Semangat mengaji!</strong>
+          <p>Satu huruf yang kamu pelajari adalah satu langkah menuju kebaikan.</p>
+        </div>
+        <button class="nav-item" id="settingsBtn">
+          <span>⚙</span> Pengaturan
+        </button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Buka menu">☰</button>
+        <div class="breadcrumb">NgajiYuk <span>/</span> <strong>Iqro' Jilid 4</strong></div>
+        <div class="top-actions">
+          <a href="halaman_1.html"><div class="points-pill">← </span> pilihan tingkat iqro'</div></a>
+          <button class="icon-button" id="themeBtn" title="Ganti tema">☾</button>
+        </div>
+      </header>
+
+      <div class="content">
+
+        <!-- BERANDA -->
+        <section class="page-section active" id="section-home">
+          <div class="welcome-banner">
+            <div class="welcome-copy">
+              <span class="eyebrow">LEVEL PEMBELAJARAN • JILID 4</span>
+              <h1>Yuk, lanjutkan<br>perjalanan mengajimu! <span>✦</span></h1>
+              <p>Belajar membaca lebih teliti, mengenali tanda baca, dan melatih kelancaran tilawah.</p>
+              <button class="primary-btn" id="startLearning">Mulai Belajar <span>→</span></button>
+            </div>
+            <div class="banner-art">
+              <div class="art-circle circle-one"></div>
+              <div class="art-circle circle-two"></div>
+              <div class="book-illustration">
+                <div class="book-cover">
+                  <span class="book-star">✦</span>
+                  <strong>اقْرَأْ</strong>
+                  <small>IQRO' 4</small>
+                </div>
+              </div>
+              <span class="floating-star star-a">✦</span>
+              <span class="floating-star star-b">✧</span>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <article class="stat-card">
+              <div class="stat-icon green">▤</div>
+              <div><small>Materi dipelajari</small><strong id="statLessons">0 / 6</strong></div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-icon gold">✦</div>
+              <div><small>Total poin</small><strong id="statPoints">0</strong></div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-icon purple">✓</div>
+              <div><small>Kuis diselesaikan</small><strong id="statQuiz">0</strong></div>
+            </article>
+          </div>
+
+          <div class="section-heading">
+            <div><span class="eyebrow">LANJUTKAN PERJALANAN</span><h2>Materi pembelajaran</h2></div>
+            <button class="text-btn" data-goto="materi">Lihat semua →</button>
+          </div>
+
+          <div class="lesson-grid" id="homeLessonGrid"></div>
+
+          <div class="home-bottom-grid">
+            <article class="daily-card">
+              <div>
+                <span class="eyebrow">TARGET HARIAN</span>
+                <h3>Sedikit demi sedikit,<br>lama-lama menjadi lancar.</h3>
+                <p>Selesaikan satu materi dan kerjakan latihan hari ini.</p>
+              </div>
+              <div class="daily-progress">
+                <div class="progress-ring" id="dailyRing"><span id="dailyPercent">0%</span></div>
+                <small>Target belajar</small>
+              </div>
+            </article>
+            <article class="quote-card">
+              <span class="quote-mark">“</span>
+              <p>Sebaik-baik kalian adalah orang yang belajar Al-Qur'an dan mengajarkannya.</p>
+              <small>HR. Bukhari</small>
+            </article>
+          </div>
+        </section>
+
+        <!-- MATERI -->
+        <section class="page-section" id="section-materi">
+          <div class="page-heading">
+            <span class="eyebrow">BELAJAR BERTAHAP</span>
+            <h1>Materi Iqro' Jilid 4</h1>
+            <p>Pilih materi, amati tanda baca, lalu praktikkan cara membacanya.</p>
+          </div>
+          <div class="lesson-layout">
+            <div class="lesson-list" id="lessonList"></div>
+            <article class="lesson-detail" id="lessonDetail">
+              <div class="detail-empty">
+                <div class="empty-icon">📖</div>
+                <h3>Pilih materi terlebih dahulu</h3>
+                <p>Materi yang kamu pilih akan tampil di bagian ini.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- SAMBUNG HURUF -->
+        <section class="page-section" id="section-sambung">
+          <div class="page-heading">
+            <span class="eyebrow">ASAH KEMAMPUAN</span>
+            <h1>Latihan Sambung Huruf</h1>
+            <p>Kenali bentuk huruf ketika berdiri sendiri dan ketika disambungkan.</p>
+          </div>
+
+          <div class="practice-intro">
+            <div class="practice-intro-icon">✣</div>
+            <div><strong>Perhatikan susunan hurufnya!</strong><p>Pilih jawaban yang benar sesuai rangkaian huruf.</p></div>
+          </div>
+
+          <div class="connection-card">
+            <div class="question-top"><span class="tag">LATIHAN MENYAMBUNG</span><span id="connectCounter">Soal 1</span></div>
+            <p class="question-instruction">Huruf-huruf berikut jika disambungkan menjadi...</p>
+            <div class="letter-pieces" id="letterPieces"></div>
+            <div class="connect-options" id="connectOptions"></div>
+            <div class="answer-feedback" id="connectFeedback" aria-live="polite"></div>
+            <div class="question-actions">
+              <button class="secondary-btn" id="connectHint">Petunjuk</button>
+              <button class="primary-btn" id="connectNext" disabled>Soal berikutnya →</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- LATIHAN MEMBACA -->
+        <section class="page-section" id="section-latihan">
+          <div class="page-heading">
+            <span class="eyebrow">PRAKTIK MEMBACA</span>
+            <h1>Ruang Latihan Membaca</h1>
+            <p>Baca perlahan, perhatikan harakat, dan ulangi sampai lancar.</p>
+          </div>
+
+          <div class="reading-toolbar">
+            <label for="readingCategory">Pilih kategori latihan</label>
+            <select id="readingCategory">
+              <option value="all">Semua latihan</option>
+              <option value="tanwin">Tanwin</option>
+              <option value="sukun">Sukun</option>
+              <option value="tasydid">Tasydid</option>
+              <option value="mad">Mad</option>
+              <option value="campuran">Campuran</option>
+            </select>
+          </div>
+
+          <div class="reading-card">
+            <div class="reading-card-head">
+              <div><span class="eyebrow">LEMBAR BACAAN</span><h3 id="readingTitle">Latihan membaca</h3></div>
+              <span class="tag" id="readingCount">0 bacaan</span>
+            </div>
+            <div class="reading-list" id="readingList"></div>
+          </div>
+
+          <div class="reading-tools">
+            <article class="tool-card">
+              <div class="tool-icon">◷</div>
+              <h3>Timer membaca</h3>
+              <p>Latih konsentrasi dan kelancaran membaca.</p>
+              <div class="timer-display" id="timerDisplay">00:00</div>
+              <div class="timer-actions">
+                <button class="primary-btn" id="timerStart">Mulai</button>
+                <button class="secondary-btn" id="timerReset">Reset</button>
+              </div>
+            </article>
+            <article class="tool-card">
+              <div class="tool-icon">🔊</div>
+              <h3>Bantuan suara</h3>
+              <p>Gunakan suara perangkat untuk mendengarkan teks Arab yang tersedia.</p>
+              <div class="voice-status" id="voiceStatus">Suara siap digunakan jika tersedia</div>
+              <button class="secondary-btn full-btn" id="stopVoice">Hentikan audio</button>
+            </article>
+          </div>
+        </section>
+
+        <!-- KUIS -->
+        <section class="page-section" id="section-kuis">
+          <div class="page-heading">
+            <span class="eyebrow">UJI PEMAHAMAN</span>
+            <h1>Kuis Pintar Iqro' 4</h1>
+            <p>Jawab pertanyaan untuk mengukur pemahamanmu.</p>
+          </div>
+
+          <div class="quiz-layout">
+            <div class="quiz-main-card">
+              <div class="quiz-top">
+                <span class="tag">KUIS PEMBELAJARAN</span>
+                <span id="quizNumber">Soal 1 dari 8</span>
+              </div>
+              <div class="quiz-progress-track"><div id="quizProgress"></div></div>
+              <div id="quizArea">
+                <h2 id="quizQuestion">Memuat pertanyaan...</h2>
+                <div class="quiz-arabic" id="quizArabic"></div>
+                <div class="quiz-options" id="quizOptions"></div>
+                <div class="quiz-feedback" id="quizFeedback" aria-live="polite"></div>
+                <button class="primary-btn quiz-next" id="quizNext" disabled>Jawaban berikutnya →</button>
+              </div>
+              <div class="quiz-result hidden" id="quizResult">
+                <div class="result-medal">🏆</div>
+                <span class="eyebrow">HASIL KUIS</span>
+                <h2 id="resultTitle">Luar biasa!</h2>
+                <div class="result-score" id="resultScore">0/8</div>
+                <p id="resultMessage"></p>
+                <button class="primary-btn" id="retryQuiz">Ulangi kuis</button>
+              </div>
+            </div>
+            <aside class="quiz-side-card">
+              <div class="quiz-side-icon">✦</div>
+              <h3>Tips sebelum menjawab</h3>
+              <ul>
+                <li>Baca pertanyaan dengan teliti.</li>
+                <li>Ingat kembali materi yang sudah dipelajari.</li>
+                <li>Jangan terburu-buru memilih jawaban.</li>
+                <li>Pelajari penjelasan setelah menjawab.</li>
+              </ul>
+            </aside>
+          </div>
+        </section>
+
+        <!-- PENCAPAIAN -->
+        <section class="page-section" id="section-pencapaian">
+          <div class="page-heading">
+            <span class="eyebrow">PERKEMBANGANMU</span>
+            <h1>Pencapaian Belajar</h1>
+            <p>Setiap latihan adalah langkah kecil menuju bacaan yang lebih baik.</p>
+          </div>
+          <div class="achievement-summary">
+            <div class="achievement-big">
+              <span>✦</span>
+              <small>Total poin terkumpul</small>
+              <strong id="achievementPoints">0</strong>
+            </div>
+            <div class="achievement-progress">
+              <div class="progress-label"><strong>Progres materi</strong><span id="achievementPercent">0%</span></div>
+              <div class="progress-track"><div id="achievementBar"></div></div>
+              <p id="achievementText">Ayo mulai pelajari materi pertamamu!</p>
+            </div>
+          </div>
+          <h2 class="subheading">Lencana pencapaian</h2>
+          <div class="badge-grid" id="badgeGrid"></div>
+          <h2 class="subheading">Riwayat materi</h2>
+          <div class="history-list" id="historyList"></div>
+        </section>
+
+        <footer class="footer">
+          <span>© 2026 NgajiYuk</span>
+          <span>Belajar • Berlatih • Istiqamah</span>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <!-- MODAL PENGATURAN -->
+  <div class="modal-backdrop hidden" id="settingsModal">
+    <div class="settings-modal">
+      <div class="modal-heading">
+        <div><span class="eyebrow">PREFERENSI</span><h2>Pengaturan belajar</h2></div>
+        <button class="icon-button" id="closeSettings">✕</button>
+      </div>
+      <label class="setting-row">
+        <span><strong>Mode gelap</strong><small>Gunakan tampilan gelap</small></span>
+        <input type="checkbox" id="darkToggle">
+      </label>
+      <label class="setting-row">
+        <span><strong>Teks bantuan</strong><small>Tampilkan keterangan materi</small></span>
+        <input type="checkbox" id="helperToggle" checked>
+      </label>
+      <label class="setting-row">
+        <span><strong>Suara</strong><small>Izinkan audio dari perangkat</small></span>
+        <input type="checkbox" id="soundToggle" checked>
+      </label>
+      <div class="modal-actions">
+        <button class="secondary-btn" id="resetProgress">Reset progres</button>
+        <button class="primary-btn" id="saveSettings">Simpan</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="iqro.4.js"></script>
+</body>
+</html>
